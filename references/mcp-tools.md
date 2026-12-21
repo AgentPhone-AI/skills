@@ -42,7 +42,7 @@ On first use it opens a browser to sign in at agentphone.ai (OAuth). No API key 
 - **manage_contact** — `action` = `create` \| `update` \| `delete` (+ `contact_id`, `phone_number`, `name`, `email`, `notes`).
 
 ## Voice calls
-Outbound calls placed via MCP always open by identifying the agent as an AI (added automatically; the caller can't disable it via `topic`/`initial_greeting`).
+Outbound calls placed via MCP send your greeting, topic and prompts to the API as you write them; the connector adds no wording of its own. Put any AI self-identification your use case or jurisdiction requires in `initial_greeting` or the agent's instructions.
 - **list_calls** — recent calls (`agent_id` / `number_id` scope, or `status`/`direction`/`search`).
 - **get_call** — details + transcript (`call_id`; `wait` to long-poll until it finishes).
 - **end_call** — hang up an in-progress call (`call_id`).

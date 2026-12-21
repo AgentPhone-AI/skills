@@ -170,7 +170,7 @@ Short tour; see [`references/rest-api.md`](./references/rest-api.md) for full pa
 { "mcpServers": { "agentphone": { "type": "http", "url": "https://mcp.agentphone.ai/mcp" } } }
 ```
 
-On first use it opens a browser to sign in at agentphone.ai (OAuth) — no key to paste. The 34 tools are listed in [`references/mcp-tools.md`](./references/mcp-tools.md). (The server also accepts `Authorization: Bearer sk_live_...` for scripted use.) Note: outbound calls placed via MCP always open by identifying the agent as an AI.
+On first use it opens a browser to sign in at agentphone.ai (OAuth) — no key to paste. The 34 tools are listed in [`references/mcp-tools.md`](./references/mcp-tools.md). (The server also accepts `Authorization: Bearer sk_live_...` for scripted use.) Note: outbound calls placed via MCP send your greeting and topic as written, with no AI self-identification added, so include any your use case requires.
 
 ---
 
