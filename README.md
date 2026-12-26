@@ -39,7 +39,7 @@ This skill connects Claude Code to the [AgentPhone API](https://agentphone.ai) v
 SKILL.md              # Entry point: onboarding, quick start, capabilities
 references/
   rest-api.md         # Complete REST API reference (every HTTP endpoint)
-  mcp-tools.md        # The 28 MCP tools
+  mcp-tools.md        # The MCP tools
 .mcp.json             # Hosted MCP server config
 ```
 
