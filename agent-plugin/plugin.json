@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agentphone",
+  "version": "1.0.0",
+  "description": "Give your AI agent a real phone number. Place voice calls, send and receive SMS, iMessage and WhatsApp messages, and read call transcripts with AgentPhone.",
+  "author": {
+    "name": "AgentPhone",
+    "email": "founders@agentphone.ai",
+    "url": "https://agentphone.ai"
+  },
+  "homepage": "https://docs.agentphone.ai",
+  "repository": "https://github.com/AgentPhone-AI/skills",
+  "license": "MIT",
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "agentphone": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  },
+  "keywords": [
+    "agentphone",
+    "phone number",
+    "phone call",
+    "call transcript",
+    "voice agent",
+    "sms",
+    "text message",
+    "imessage",
+    "whatsapp message",
+    "telephony"
+  ]
+}
