@@ -32,13 +32,13 @@ For each one:
 
 One yes covers one action. A preview is not a sent message, so report success only from the confirmed result.
 
-`delete_agent`, `delete_webhook`, `set_webhook`, `update_webhook` and `end_call` act immediately, with no preview. Ask before using them.
+`update_agent`, `delete_agent`, `set_webhook`, `update_webhook`, `delete_webhook` and `end_call` act immediately, with no preview. Ask before using them.
 
 ## Send a message
 
 1. Write the number in E.164 form, such as `+14155551234`. Ask if the country code is unclear.
 2. Run `check_readiness` with the `number_id`, `channel` and `to_number`. Fix any blockers it lists.
-3. Preview, get approval, then send with `send_message`. Leave out `channel` to let AgentPhone choose SMS or iMessage. Use `channel: "whatsapp"` for WhatsApp. Starting a new WhatsApp conversation needs an approved template.
+3. Preview, get approval, then send with `send_message`. Leave out `channel` to let AgentPhone choose SMS or iMessage. Use `channel: "whatsapp"` for WhatsApp. A first message, or any message outside WhatsApp's 24-hour reply window, needs an approved template.
 
 ## Wait for a reply
 
@@ -49,7 +49,7 @@ Use `watch_messages` with the ID of the number you sent from, then read the repl
 Use `make_conversation_call` when AgentPhone's AI should hold the conversation. Use `make_call` only when the user has a webhook that drives it.
 
 1. Give a specific `topic`: the goal, the facts the caller may share, and what to do if the goal cannot be met.
-2. The greeting is spoken as written. AgentPhone adds no AI disclosure on MCP calls, so put one in `initial_greeting`, for example "Hi, I'm Jordan's AI assistant, calling to book a table."
+2. The greeting is spoken as written. The MCP server adds no AI disclosure, so put one in `initial_greeting`, for example "Hi, I'm Jordan's AI assistant, calling to book a table."
 3. Preview, get approval, then place the call.
 4. The tool returns a call ID straight away, not the outcome. Use `get_call` with that ID for the status and transcript, and report only what the transcript says.
 
