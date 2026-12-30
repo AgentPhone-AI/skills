@@ -38,7 +38,7 @@ One yes covers one action. A preview is not a sent message, so report success on
 
 1. Write the number in E.164 form, such as `+14155551234`. Ask if the country code is unclear.
 2. Run `check_readiness` with the `number_id`, `channel` and `to_number`. Fix any blockers it lists.
-3. Preview, get approval, then send with `send_message`. Leave out `channel` to let AgentPhone choose SMS or iMessage. Use `channel: "whatsapp"` for WhatsApp. A first message, or any message outside WhatsApp's 24-hour reply window, needs an approved template.
+3. Preview, get approval, then send with `send_message`. Leave out `channel` to let AgentPhone choose SMS or iMessage. Use `channel: "whatsapp"` for WhatsApp. Outside WhatsApp's 24-hour reply window, including when you message someone first, you need an approved template.
 
 ## Wait for a reply
 
