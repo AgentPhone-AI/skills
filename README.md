@@ -18,6 +18,37 @@ Give your AI agents phone numbers, SMS, and voice calls — right from Claude Co
    /agentphone create an agent called My Assistant and buy it a phone number
    ```
 
+## Hermes Agent and Kiro
+
+The [`agent-plugin/`](agent-plugin/) folder is a portable [Agent Plugins](https://agent-plugins.org) package. It bundles the hosted MCP server with a skill for texting, calling and waiting for replies. You sign in through your browser, so there is no key to paste.
+
+**Hermes Agent**
+
+```bash
+hermes plugins install AgentPhone-AI/skills/agent-plugin --no-enable
+hermes plugins enable agentphone
+hermes mcp login agentphone
+```
+
+Start a new Hermes session afterwards. The plugin asks Hermes to get your approval for each AgentPhone tool, because calls, messages and numbers cost money. Choose **Once** for calls, messages and purchases, since **Always** stops Hermes asking for that tool.
+
+**Kiro IDE**
+
+Open **Powers → Add Custom Power → Import power from a repository URL** and paste:
+
+```
+https://github.com/AgentPhone-AI/skills/tree/main/agent-plugin
+```
+
+**Kiro CLI**
+
+```bash
+git clone https://github.com/AgentPhone-AI/skills.git agentphone-skills
+kiro-cli powers install ./agentphone-skills/agent-plugin
+```
+
+To check the connection without sending anything, ask: "Use AgentPhone to show my agents and phone numbers."
+
 ## What it can do
 
 - Create and manage AI voice agents
@@ -41,6 +72,7 @@ references/
   rest-api.md         # Complete REST API reference (every HTTP endpoint)
   mcp-tools.md        # The 28 MCP tools
 .mcp.json             # Hosted MCP server config
+agent-plugin/         # Plugin for Hermes Agent and Kiro
 ```
 
 ## License
